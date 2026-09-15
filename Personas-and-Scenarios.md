@@ -9,6 +9,9 @@ Get product alerts fast
 Get drop alerts
 Quickly get access to trendy items
 
+<img width="1448" height="1086" alt="Carson" src="https://github.com/user-attachments/assets/20d91e4b-b7c2-4ee7-9f57-354b9588aed3" />
+
+
 
 Window Shopper (Chloe) - 
 21 year old female from Santa Monica 
@@ -16,6 +19,7 @@ She is a full time student at UCLA in Communication Studies, who hopes to work w
 Goals:
 Browse and search products based on categories 
 Find the perfect product 
+
 <img width="452" height="679" alt="Chloe image" src="https://github.com/user-attachments/assets/e285eb69-10ea-4a33-bec6-eb6af35fc63b" />
 
 
@@ -26,6 +30,8 @@ Goals:
 Sale alerts to spend less money
 Be able to search through products easily
 
+<img width="612" height="408" alt="Corbin" src="https://github.com/user-attachments/assets/1a6477aa-227d-48e7-a43c-6a74bdaa52fb" />
+
 
 
 Collector (Clarence) - 
@@ -35,12 +41,18 @@ Goals:
 Purchase the latest TCG product when it comes out
 Know when the newest TCG product is released
 
+<img width="612" height="374" alt="Clarence" src="https://github.com/user-attachments/assets/626e5707-68b3-4ebb-b5bd-24a0cb0b769b" />
+
+
+
 Penny Pincher (Collins) - 
 Is a 62 year old Male from Angoon, Alaska
 Collins is retired and so is on a fixed income. They only look to buy things that they specifically need and do not do a lot of browsing. Also purchases things only once they are on a good sale. They have a decent grasp on technology and how to use it.
 Spends most of their time relaxing at home working on random types of projects in the garage. Fixing furniture and the like. Also doing some random woodworking tasks.
 Goals:
 Know when an item goes on a deep sale
+
+<img width="612" height="408" alt="Collins" src="https://github.com/user-attachments/assets/800447eb-7b0c-436a-b060-ab04210f2798" />
 
 
 
