@@ -1,6 +1,6 @@
-Welcome to the quickcop wiki!
+#[QuickCop](https://github.com/ChicoState/quickcop/wiki)
 
-Quickcop is an application that monitors product stocks and prices for you, so that you don't miss sales and drops.
+QuickCop is an application that monitors product stocks and prices for you, so that you don't miss sales and drops.
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 ## Executive Summary
