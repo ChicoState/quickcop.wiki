@@ -1,3 +1,5 @@
+# [QuickCop](https://github.com/ChicoState/quickcop/wiki)
+
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 ## Introduction
