@@ -44,9 +44,28 @@ Needs Revealed: Users want alerts that are fast and customizable (by price and b
 Scores (1-10)
 | Heuristic | Score |
 |---|---|
-| Visability of system status | 8 |
-| Visability of system status | 8 |
-| Visability of system status | 8 |
-| Visability of system status | 8 |
-| Visability of system status | 8 |
-| Visability of system status | 8 |
+| Visibility of system status | 8 |
+| Match between system and real world | 9 |
+| User control and freedom | 5 |
+| Consistency and standards | 7 |
+| Error Prevention | 8 |
+| Recognition rather than recall | 9 |
+| Flexibility and efficiency of use | 2 |
+| Aesthetic and minimalist design | 8 |
+| Help users recognize, diagnose, and recover from errors | 5 |
+| Help and documentation | 8 |
+| Average | 6.9 |
+
+Key Findings:
+* Visibility of system status (8): The site responds quickly when clicking products. A spinning "constantly checking for stock" indicator shows when you're signed in and receiving alerts, and the Alert Me button becomes a greyed-out Watched button with a checkmark. Problem: it's inconsistent, since clicking a related product sends the user to an Amazon page instead of a HotStock product page.
+* Match with the real world (9): The wording ("in stock," "out of stock," "alert me," "watched," "tracked stores") is plain and familiar, and the homepage grid with a sidebar of popular items mirrors window shopping.
+* User control and freedom (5): Problem: there is no back or cancel option within the site; users must rely on the browser's back button.
+* Consistency and standards (7): Pages look consistent. Problem: the search bar doesn't respond to the Enter key and only shows a dropdown of similarly named items with very small preview images, making it hard to identify the right product, especially within a series.
+* Error prevention (8): The site prevents registering a username or email that already exists.
+* Recognition rather than recall (9): Everything is labeled, and the minimal feature set keeps users from getting lost.
+* Flexibility and efficiency (2): Problem: setting up one alert is easy, but setting up many means searching for each product, clicking alert, and entering criteria each time. There are no shortcuts or bulk tools for advanced users.
+* Aesthetic and minimalist design (8): Minimal and uncluttered; not especially attractive, but nothing competes for attention.
+* Error recovery (5): Problem: the signup error is vague (it says the username or email is taken or the password could be incorrect) and the login error doesn't say whether the email or password is wrong.
+* Help and documentation (8): A usage explanation appears at the top of the main page and an FAQ is linked in the footer. 
+
+Needs revealed: Users need a fast, low effort way to set up multiple alerts, clear feedback about what is being watched, and easy way to back out of or undo actions, reliable search that finds the correct product and takes you to a page not a hard to read dropdown, and specific error messages.
