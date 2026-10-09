@@ -9,20 +9,20 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 ## Executive Summary
 - Our competitive analysis revealed a need for a smoother streamlined process.
- - Customizable alerts: add price filters for alerts on sales and filters for specific stores
+  - Customizable alerts: add price filters for alerts on sales and filters for specific stores
 
 - Our heuristic evaluation of our competitor revealed good application design and wording but had faults:
- - tracking ability is shallow and without much depth
- - hard to navigate back on application
+  - tracking ability is shallow and without much depth
+  - hard to navigate back on application
 
 - Personas and scenarios show the different needs of our users.
- - have good customizable alerts
- - be able to browse for products well on the application
+  - have good customizable alerts
+  - be able to browse for products well on the application
 
 - Our initial sketch and designs show:
- - different ways to browse for items
- - filters for browsing and finding the item you need
- - information on sales and drops before even tracking the item
+  - different ways to browse for items
+  - filters for browsing and finding the item you need
+  - information on sales and drops before even tracking the item
 
 
 [Full phase 1 report](https://github.com/ChicoState/quickcop/wiki/phasel)
