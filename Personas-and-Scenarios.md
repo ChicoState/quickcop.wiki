@@ -1,4 +1,6 @@
-Personas and Scenarios - QuickCop
+# [QuickCop](https://github.com/ChicoState/quickcop/wiki)
+
+# Personas and Scenarios - QuickCop
 
 Personas:
 
