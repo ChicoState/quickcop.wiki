@@ -5,6 +5,7 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 # User-Centered Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/quickcop/wiki/Personas-and-Scenarios)
 - [Sketches](https://github.com/ChicoState/quickcop/wiki/sketches)
+- [Wireframes](https://github.com/ChicoState/quickcop/wiki/Wireframes)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 ## Executive Summary
