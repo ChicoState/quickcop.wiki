@@ -30,7 +30,7 @@ Browse and search products based on categories
 <img width="452" height="679" alt="Chloe image" src="https://github.com/user-attachments/assets/e285eb69-10ea-4a33-bec6-eb6af35fc63b" />
 
 
-### Overspender (Corbin)
+### Overspender (Corbin) - 
 39 year old Male from Sacramento, CA
 
 He is a father of 2 girls in a suburb neighborhood of Sacramento. He is a Civil Engineer who is well off and his wife takes on the stay at home mother role. His job pays well and isn't too much work but he looks forward to being home with family everyday. Most of his hangouts now involve bringing his family to outdoor activities with his friends, like a day at the river or going to the park. He dotes on his daughters too much and anything they remotely mention he buys for them. This often leads to him overspending and buying too many products. He wishes he could start setting reminders for sales so he can lessen the blow to their bank accounts. 
