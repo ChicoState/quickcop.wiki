@@ -76,20 +76,18 @@ Needs revealed: Users need a fast, low effort way to set up multiple alerts, cle
 From our competitive anaylsis and heuristic evaluation, we found the that the current tools are usefule for notifying the users but they still have a few issues. Setting up alerts takes too many steps, not much control over the alerts, and finding the right product can be hard. Based on the issues given and the needs of our personas, we came up with the following recommendations.
 
 ### Design recommendation:
-1. Customizable alerts
+1. Customizable quick alerts
 - Different users want different kinds of alerts
   - Carson wants restock and drop alerts
   - Corbin and Collins wants sales and price drop alerts
   - Clarence wants upcoming releases alerts
 - QuickCop should allow users to choose the type of alert they want and which stores.
 - Make setting up alerts faster
+  - HotStock.io scored 2/10 for flexibility and efficiency because users have to repeat the same steps for every alert
+- QuickCop should allow users to set up multiple alerts at once or reuse settings from previous alerts
+  - Users like Carson and Clarence may want to track a lot of products
 
-HotStock.io scored 2/10 for flexibility and efficiency because users have to repeat the same steps for every alert
-Users like Carson and Clarence may want to track a lot of products
-
-QuickCop should allow users to set up multiple alerts at once or reuse settings from previous alerts
-
-* Better search and browsing
+2. Better search and browsing
 
 Hotstock.io's search is limited and doesn't show a full page when pressing enter 
 
