@@ -14,8 +14,13 @@ On the left is the wireframe for our start up login page and on the right is the
 
 <img width="399" height="858" alt="image" src="https://github.com/user-attachments/assets/303e4bbc-49be-4fe4-9d7a-b4b6f335fc54" />
 
+On the left is the main page frame and the right is the individual product page.
+
 
 <img width="396" height="858" alt="image" src="https://github.com/user-attachments/assets/0bb83023-b88d-4062-9b62-3e0c6a699c7e" />
 
 
 <img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/f2ecd336-50ef-4cca-a1a4-d267581618eb" />
+
+On the left is when the hamburger menu is open and on the right is the see all specific category or store page.
+
