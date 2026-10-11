@@ -72,7 +72,8 @@ Know when an item goes on a deep sale
 
 
 
-Scenarios:
+##Scenarios:
+
 Reseller (Carson)
 Carson hears about a new concert headlining with some very popular artists and wants to get some tickets so that he can sell them later at a markup. He sits in front of his computer for the entire day refreshing the page to make sure that he can get the product first.
 
