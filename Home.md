@@ -18,12 +18,15 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 
 - Personas and scenarios show the different needs of our users.
   - have good **customizable alerts**
+  - make setting up alerts efficient 
   - be able to **browse for products well** on the application
 
 - Our initial sketch and designs show:
   - different ways to browse for items
   - **filters** for browsing and finding the item you need
   - information on sales and drops before even tracking the item
+
+- Alert to purchase should be quick
 
 
 [Full phase 1 report](https://github.com/ChicoState/quickcop/wiki/phasel)
