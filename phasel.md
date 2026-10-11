@@ -100,3 +100,41 @@ Hotstock.io's search is limited and doesn't show a full page when pressing enter
 Users like Chloe and Corbin may also want to browse instead of searching for a certain item
 
 QuickCop should have a search results page, categories, and filters to make finding items/products you want easier and faster.
+
+* Clear feedback and navigation
+
+Hotstock.io didn't have the best user control and freedom because back and cancel options weren't always available. 
+
+QuickCop should clearly show when an action is completed and make it easy and easily noticeable to go back, cancel, or undo something. 
+
+* Direct and clear error message
+
+Hotstock.io had vague signup and login errors. It didn't specify what was wrong but included that email, password, or user name may be wrong. With that the user may not know what exactly was wrong.
+
+QuickCop should make it quick and easy to know what went wrong.
+
+* Fast Purchasing
+
+QuickCop should make it quick and easy to go from getting a notification to purchasing the product. 
+
+* Honest alert speed
+
+QuickCop should be clear and honest about alert speed and how fast they are expected to arrive. Avoid promising speeds that can't be guaranteed. 
+
+## Caveats
+
+* Only one competitor was fully evaluated
+
+The heuristic evaluation was only fully done on Hotstock.io. Trackalacker was looked at and partly evaluated but not fully evaluated.
+
+* Small evaluation team
+
+Only three team members evaluated the site. More evaluators may have helped finding problems we may have missed
+
+* Project changes
+
+Evaluation was done during the time where the project was initially supposed to be a browser extension. Now, QuickCop has changed to an app so some of our findings might not apply
+
+* Limited Testing
+
+While evaluating, we only tested the free version. No paid or higher tier subscription was tested
