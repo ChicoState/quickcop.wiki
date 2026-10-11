@@ -6,6 +6,8 @@
 
 <img width="399" height="859" alt="image" src="https://github.com/user-attachments/assets/b85004e5-a8cd-4f30-acd2-7cc6446cff0a" />
 
+On the left is the wireframe for our start up login page and on the right is the register account page.
+
 
 <img width="406" height="855" alt="image" src="https://github.com/user-attachments/assets/75cead53-973a-4a1b-af06-fa1ba814460f" />
 
