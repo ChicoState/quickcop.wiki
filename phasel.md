@@ -88,32 +88,23 @@ From our competitive anaylsis and heuristic evaluation, we found the that the cu
   - Users like Carson and Clarence may want to track a lot of products
 
 2. Better search and browsing
+- Hotstock.io's search is limited and doesn't show a full page when pressing enter 
+- Users like Chloe and Corbin may also want to browse instead of searching for a certain item
+- QuickCop should have a search results page, categories, and filters to make finding items/products you want easier and faster.
 
-Hotstock.io's search is limited and doesn't show a full page when pressing enter 
+3. Clear feedback and navigation
+- Hotstock.io didn't have the best user control and freedom because back and cancel options weren't always available. 
+- QuickCop should clearly show when an action is completed and make it easy and easily noticeable to go back, cancel, or undo something. 
 
-Users like Chloe and Corbin may also want to browse instead of searching for a certain item
+4. Direct and clear error message
+- Hotstock.io had vague signup and login errors. It didn't specify what was wrong but included that email, password, or user name may be wrong. With that the user may not know what exactly was wrong.
+- QuickCop should make it quick and easy to know what went wrong.
 
-QuickCop should have a search results page, categories, and filters to make finding items/products you want easier and faster.
+5. Fast Purchasing
+- QuickCop should make it quick and easy to go from getting a notification to purchasing the product. 
 
-* Clear feedback and navigation
-
-Hotstock.io didn't have the best user control and freedom because back and cancel options weren't always available. 
-
-QuickCop should clearly show when an action is completed and make it easy and easily noticeable to go back, cancel, or undo something. 
-
-* Direct and clear error message
-
-Hotstock.io had vague signup and login errors. It didn't specify what was wrong but included that email, password, or user name may be wrong. With that the user may not know what exactly was wrong.
-
-QuickCop should make it quick and easy to know what went wrong.
-
-* Fast Purchasing
-
-QuickCop should make it quick and easy to go from getting a notification to purchasing the product. 
-
-* Honest alert speed
-
-QuickCop should be clear and honest about alert speed and how fast they are expected to arrive. Avoid promising speeds that can't be guaranteed. 
+6. Honest alert speed
+- QuickCop should be clear and honest about alert speed and how fast they are expected to arrive. Avoid promising speeds that can't be guaranteed. 
 
 ## Caveats
 
