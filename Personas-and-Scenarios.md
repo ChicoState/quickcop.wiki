@@ -2,9 +2,9 @@
 
 # Personas and Scenarios - QuickCop
 
-Personas:
+## Personas:
 
-Reseller (Carson) - 
+### Reseller (Carson) - 
 42 year old Male from Dublin, California
 
 Carson is a reseller of goods on ebay and other apps. This role is their main form of income. They are somewhat tech savvy, but impatient and easily angered with their tech. They dislike missing out on product drops as it affects their income. His day to day is mostly sitting at home refreshing media and shopping sites while rotting to videos. They prefer products that come in drops and are exclusive as they are big money. Especially ones that move quickly in the market like what's trendy.
@@ -72,7 +72,7 @@ Know when an item goes on a deep sale
 
 
 
-##Scenarios:
+## Scenarios:
 
 Reseller (Carson)
 Carson hears about a new concert headlining with some very popular artists and wants to get some tickets so that he can sell them later at a markup. He sits in front of his computer for the entire day refreshing the page to make sure that he can get the product first.
