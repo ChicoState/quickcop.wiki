@@ -10,9 +10,9 @@
 Carson is a reseller of goods on ebay and other apps. This role is their main form of income. They are somewhat tech savvy, but impatient and easily angered with their tech. They dislike missing out on product drops as it affects their income. His day to day is mostly sitting at home refreshing media and shopping sites while rotting to videos. They prefer products that come in drops and are exclusive as they are big money. Especially ones that move quickly in the market like what's trendy.
 
 Goals:
-Get product alerts fast, 
-Get drop alerts,
-Quickly get access to trendy items
+- Get product alerts fast, 
+- Get drop alerts,
+- Quickly get access to trendy items
 
 <img width="774" height="543" alt="Carson" src="https://github.com/user-attachments/assets/20d91e4b-b7c2-4ee7-9f57-354b9588aed3" />
 
@@ -24,8 +24,8 @@ Quickly get access to trendy items
 She is a full time student at UCLA in Communication Studies, who hopes to work with children at some point. She likes to set up her classes to be in the earlier half of the day so she can hang out with friends. She really enjoys finding the right gifts for the right person. Recently she moved into an apartment with her friends and likes to make the place feel homely and just right. She prefers buying the perfect product after browsing options and reviews, often not even buying something as it's not good enough. Her friends like to hang out with her by going to malls and shopping centers to look around. 
 
 Goals:
-Browse and search products based on categories 
-, Find the perfect product 
+- Browse and search products based on categories 
+- Find the perfect product 
 
 <img width="452" height="679" alt="Chloe image" src="https://github.com/user-attachments/assets/e285eb69-10ea-4a33-bec6-eb6af35fc63b" />
 
@@ -36,8 +36,8 @@ Browse and search products based on categories
 He is a father of 2 girls in a suburb neighborhood of Sacramento. He is a Civil Engineer who is well off and his wife takes on the stay at home mother role. His job pays well and isn't too much work but he looks forward to being home with family everyday. Most of his hangouts now involve bringing his family to outdoor activities with his friends, like a day at the river or going to the park. He dotes on his daughters too much and anything they remotely mention he buys for them. This often leads to him overspending and buying too many products. He wishes he could start setting reminders for sales so he can lessen the blow to their bank accounts. 
 
 Goals:
-Sale alerts to spend less money
-, Be able to search through products easily
+- Sale alerts to spend less money
+- Be able to search through products easily
 
 <img width="612" height="408" alt="Corbin" src="https://github.com/user-attachments/assets/1a6477aa-227d-48e7-a43c-6a74bdaa52fb" />
 
@@ -49,8 +49,8 @@ Sale alerts to spend less money
 They recently graduated from Miami University with a Masters Degree in English Literature. They live in an apartment complex with 2 other roommates. No pets are allowed in the apartment. They work as an editor for a newspaper. In their spare time they like to hangout with their roommates and play board and card games. Through this they like to keep up to date with the latest products coming out for TCGs.
 
 Goals:
-Purchase the latest TCG product when it comes out
-, Know when the newest TCG product is released
+- Purchase the latest TCG product when it comes out
+- Know when the newest TCG product is released
 
 <img width="612" height="374" alt="Clarence" src="https://github.com/user-attachments/assets/626e5707-68b3-4ebb-b5bd-24a0cb0b769b" />
 
@@ -63,7 +63,7 @@ Collins is retired and so is on a fixed income. They only look to buy things tha
 Spends most of their time relaxing at home working on random types of projects in the garage. Fixing furniture and the like. Also doing some random woodworking tasks.
 
 Goals:
-Know when an item goes on a deep sale
+- Know when an item goes on a deep sale
 
 <img width="612" height="408" alt="Collins" src="https://github.com/user-attachments/assets/800447eb-7b0c-436a-b060-ab04210f2798" />
 
