@@ -73,7 +73,7 @@ Key Findings:
 Needs revealed: Users need a fast, low effort way to set up multiple alerts, clear feedback about what is being watched, and easy way to back out of or undo actions, reliable search that finds the correct product and takes you to a page not a hard to read dropdown, and specific error messages.
 
 ## Conclusion:
-From our competitive anaylsis and heuristic evaluation, we found the that the current tools are usefule for notifying the users but they still have a few issues. Setting up alerts takes too many steps, not much control over the alerts, and finding the right product can be hard. Based on the issues given and the needs of our personas, we came up with the following recommendations.
+From our competitive analysis and heuristic evaluation, we found the that the current tools are useful for notifying the users but they still have a few issues. Setting up alerts takes too many steps, not much control over the alerts, and finding the right product can be hard. Based on the issues given and the needs of our personas, we came up with the following recommendations.
 
 ### Design recommendation:
 1. Customizable quick alerts
