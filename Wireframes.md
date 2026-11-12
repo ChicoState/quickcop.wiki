@@ -34,3 +34,15 @@ The hamburger menu allows users to navigate to different sections of QuickCop. U
 When users select a category or store, they are taken to a page showing products that are related to that selection. From this page, they can choose a product to view its details.
 
 This provides users with another way to find products without needing to search for them directly.
+
+
+# How wireframe connects
+
+- You find QuickCop for the first time and decided to give it a shot. You open it up and the very first thing you see is the main page. It shows a lists of products and categories you can choose from. 
+- After spending some time on the app, you end up liking what the app does. So you want to create an account. When creating an account you get sent to the 'create account' page. 
+- After completing the account creation, you then login and return back to the main page. 
+- You wonder if any Pokémon elite trainer boxes are in stock so you search for one. After finding one you like, you click on it which sends you to the individual item page. This is where it shows you the products details, price, availability, stores, and price history. 
+- You see that the product isn't in stock and you want know when it will be in stock. 
+- In the product page, you see a watch/track item so you click on that. This will alert you via notification when the product is back in stock.
+- After tracking the item, you think about it and realize that you only want the product if it is half off or less. So you look around to see if you can find something that allows you to be alerted for a specific price. 
+- You see a gear icon, looking like a settings button right next to the tracking button. You click on it an it pops up settings for alerts where you can customize when you get alerts. 
