@@ -4,7 +4,7 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 
 # UX Team Members
 - Kevin - 
-- Mattew - 
+- Matthew - Initial sketches, Heuristic evaluation, Wireframes, Review cognitive walkthrough, Writeup
 - Neil - 
 
 # User-Centered Design Artifacts
