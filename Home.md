@@ -2,6 +2,11 @@
 
 QuickCop is an application that monitors product stocks and prices for you, so that you don't miss sales and drops.
 
+# UX Team Members
+- Kevin - 
+- Mattew - 
+- Neil - 
+
 # User-Centered Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/quickcop/wiki/Personas-and-Scenarios)
 - [Sketches](https://github.com/ChicoState/quickcop/wiki/sketches)
