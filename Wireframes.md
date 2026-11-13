@@ -43,6 +43,17 @@ When users select a category or store, they are taken to a page showing products
 This provides users with another way to find products without needing to search for them directly.
 
 
+<img width="393" height="852" alt="Menu - ALready tracked items" src="https://github.com/user-attachments/assets/c04a641d-93aa-478b-b1c1-acf6cd280aa1" />
+
+
+<img width="393" height="852" alt="Item page - already tracked - popup opened" src="https://github.com/user-attachments/assets/e87feb44-5472-4cb8-8d32-0a5aa6c606c8" />
+
+
+On the left is what the main menu will look like when you have already set some products to watched and the see more sends you to a page like category/store selector but for all watched items.
+
+The right is the item page of something you have set to watched with its mini notification settings opened. Once you set a product to watch the button changes and the settings icon appear. Within the mini settings you can change things like discount needed to notify, acceptable stores, and in stock notifications. There is also a item watched page with the mini settings closed but it is almost identical to the basic item page other than the watch button and settings icon, so it is redundant to add it. 
+
+
 # How wireframe connects
 
 - You find QuickCop for the first time and decided to give it a shot. You open it up and the very first thing you see is the main page. It shows a lists of products and categories you can choose from. 
