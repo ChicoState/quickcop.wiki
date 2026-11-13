@@ -5,7 +5,7 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 # UX Team Members
 - Kevin - 
 - Matthew - Initial sketches, Heuristic evaluation, Wireframes, Review of cognitive walkthrough, Personas and Scenarios, Writeup
-- Neil - Initial sketches, analysis and evaluation, Wireframes, Personas and Scenarios
+- Neil - Initial sketches, analysis and evaluation, Wireframes, Personas and Scenarios, Review of cognitive walkthrough
 
 # User-Centered Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/quickcop/wiki/Personas-and-Scenarios)
