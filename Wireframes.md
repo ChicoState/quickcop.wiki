@@ -22,6 +22,8 @@ The main page is where users can browse and search for products they are interes
 
 The product details page shows more information about the product, including prices and if it is in stock from different retailers. From here, users can select a retailer to visit its website and purchase the product.
 
+Modification done after Cognitive Evaluation, added buy and store name buttons on store slider to emphasize more how the app works at this time. Allowing users to transfer to the place to buy it easily.
+
 
 <img width="393" height="852" alt="Hamburger Menu" src="https://github.com/user-attachments/assets/ec7769c3-6bef-467f-9137-57f2ef94b0fe" />
 
@@ -32,6 +34,7 @@ On the left is when the hamburger menu is open and on the right is the see all s
 
 The hamburger menu allows users to navigate to different sections of QuickCop. Users can open this menu from the main page to see more navigation options.
 
+On the right is the hamburger menu wireframe with one of the 2 dropdowns open. They both dropdown into some of the more popular choices and a see all.
 
 <img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/f2ecd336-50ef-4cca-a1a4-d267581618eb" />
 
