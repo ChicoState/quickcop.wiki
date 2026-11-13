@@ -48,7 +48,8 @@ QuickCop is an application that monitors product stocks and prices for you, so t
   - Actual store and searched item pages
 
 - Wireframes give a better idea of the workflow and more details of the app
-  - 
+  - More details shown like price charts
+  - Better formatting to know how it will look in the end
 
 
 [Full phase 2 report](https://github.com/ChicoState/quickcop/wiki/phase1l)
