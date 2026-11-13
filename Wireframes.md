@@ -11,9 +11,9 @@ On the left is the wireframe for our start up login page and on the right is the
 New users can create and account and then login after. Existing users can simply login. After logging in, they are taken to the main page.
 
 
-<img width="406" height="855" alt="image" src="https://github.com/user-attachments/assets/75cead53-973a-4a1b-af06-fa1ba814460f" />
+<img width="393" height="852" alt="Menu" src="https://github.com/user-attachments/assets/fa387fd5-f28c-45f8-88ee-ed2502d72332" />
 
-<img width="414" height="900" alt="image" src="https://github.com/user-attachments/assets/566a2dad-873f-4b62-9ecb-c43b53e1f05b" />
+<img width="393" height="852" alt="Item page" src="https://github.com/user-attachments/assets/412f36e1-7cd2-466e-bf3e-246c0fe2d321" />
 
 
 On the left is the main page frame and the right is the individual product page.
