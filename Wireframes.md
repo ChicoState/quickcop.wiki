@@ -22,14 +22,18 @@ The main page is where users can browse and search for products they are interes
 
 The product details page shows more information about the product, including prices and if it is in stock from different retailers. From here, users can select a retailer to visit its website and purchase the product.
 
-<img width="396" height="858" alt="image" src="https://github.com/user-attachments/assets/0bb83023-b88d-4062-9b62-3e0c6a699c7e" />
 
+<img width="393" height="852" alt="Hamburger Menu" src="https://github.com/user-attachments/assets/ec7769c3-6bef-467f-9137-57f2ef94b0fe" />
 
-<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/f2ecd336-50ef-4cca-a1a4-d267581618eb" />
+<img width="393" height="852" alt="Hamburger Menu Extended" src="https://github.com/user-attachments/assets/7b9d4d26-4a63-4fb7-a3f9-dea9a6378b5e" />
+
 
 On the left is when the hamburger menu is open and on the right is the see all specific category or store page.
 
 The hamburger menu allows users to navigate to different sections of QuickCop. Users can open this menu from the main page to see more navigation options.
+
+
+<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/f2ecd336-50ef-4cca-a1a4-d267581618eb" />
 
 When users select a category or store, they are taken to a page showing products that are related to that selection. From this page, they can choose a product to view its details.
 
