@@ -4,7 +4,11 @@
 
 ## Introduction
 
+During Phase I, our team focused on understanding our users and analyzing our competitors through competitive analysis and heuristic evaluation. From our findings, we saw many usability issues like limited alert customizations, unclear navigation, and a lack of user control. 
 
+For Phase II, we focused on evaluating our wireframes and see what could be improved. We did cognitive walkthrough with three evaluators from outside our team to see how users would use our app and see if any problems may occur. We also gather informal feedback from fellow software engineering students during a demo of the app.
+
+Using the feedback from both methods, we identified many areas that needed some improvements like the purchasing process, missing screens, navigation, and notification settings. These helped us in coming up with designs recommendation that could further improve QuickCop.
 
 ## Methods
 
