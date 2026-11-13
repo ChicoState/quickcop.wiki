@@ -39,10 +39,15 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 # Phase 2: Refining interaction and designing wireframes
 ## Executive Summary
 
+- Informal feedback mainly related to ease of use and better user control
+  - more customizable notification settings like frequency and price range
+  - automatic buying and help purchasing
+
 - Cognitive walkthroughs revealed a need to better show what the app does at the item page level and browsing pages
   - Obvious buy and alert buttons to show what the app does
   - Actual store and searched item pages
 
+- Wireframes 
 
 
 [Full phase 2 report](https://github.com/ChicoState/quickcop/wiki/phase1l)
