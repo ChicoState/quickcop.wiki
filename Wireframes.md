@@ -13,8 +13,8 @@ New users can create and account and then login after. Existing users can simply
 
 <img width="406" height="855" alt="image" src="https://github.com/user-attachments/assets/75cead53-973a-4a1b-af06-fa1ba814460f" />
 
+<img width="414" height="900" alt="image" src="https://github.com/user-attachments/assets/566a2dad-873f-4b62-9ecb-c43b53e1f05b" />
 
-<img width="399" height="858" alt="image" src="https://github.com/user-attachments/assets/303e4bbc-49be-4fe4-9d7a-b4b6f335fc54" />
 
 On the left is the main page frame and the right is the individual product page.
 
