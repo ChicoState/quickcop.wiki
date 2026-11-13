@@ -1,10 +1,10 @@
 # [QuickCop](https://github.com/ChicoState/quickcop/wiki)
 
 
-<img width="395" height="861" alt="image" src="https://github.com/user-attachments/assets/7245a9bc-0f84-4912-9b42-c72c405497c0" />
+<img width="393" height="852" alt="Sign In" src="https://github.com/user-attachments/assets/7641274a-f507-4221-a07b-86c9eab20843" />
 
+<img width="393" height="852" alt="Create Account" src="https://github.com/user-attachments/assets/e130f875-ca26-4001-9903-4ad3d1d602d3" />
 
-<img width="399" height="859" alt="image" src="https://github.com/user-attachments/assets/b85004e5-a8cd-4f30-acd2-7cc6446cff0a" />
 
 On the left is the wireframe for our start up login page and on the right is the register account page.
 
