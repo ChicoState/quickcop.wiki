@@ -42,9 +42,9 @@ On the right is the hamburger menu wireframe with one of the 2 dropdowns open. T
 <img width="393" height="852" alt="Store - specific" src="https://github.com/user-attachments/assets/df2ee0a0-da31-4aba-aed4-8e6a229d6199" />
 
 
+On the left is what shows up when you click the see all in the dropdowns from the hamburger menu above. You can then choose a further option.
 
-
-When users select a category or store, they are taken to a page showing products that are related to that selection. From this page, they can choose a product to view its details.
+When users select a category or store, they are taken to a page showing products that are related to that selection(it includes the name of said category/store then all of its related prodcuts) . From this page, they can choose a product to view its details. 
 
 This provides users with another way to find products without needing to search for them directly.
 
@@ -59,6 +59,16 @@ On the left is what the main menu will look like when you have already set some 
 
 The right is the item page of something you have set to watched with its mini notification settings opened. Once you set a product to watch the button changes and the settings icon appear. Within the mini settings you can change things like discount needed to notify, acceptable stores, and in stock notifications. There is also a item watched page with the mini settings closed but it is almost identical to the basic item page other than the watch button and settings icon, so it is redundant to add it. 
 
+
+<img width="393" height="852" alt="Account settings" src="https://github.com/user-attachments/assets/9eab2644-35a7-4983-85b2-4bdcd94f1d75" />
+
+<img width="391" height="852" alt="Profile change" src="https://github.com/user-attachments/assets/937a5b3a-f004-4aff-baf1-653dd1f0ef9d" />
+
+
+
+On the left is the account page that shows up when you click the profile image on any menu. Its how you sign out and make further settings changes.
+
+On the right is the profile change settings page
 
 # How wireframe connects
 
