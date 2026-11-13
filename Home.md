@@ -39,6 +39,8 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 # Phase 2: Refining interaction and designing wireframes
 ## Executive Summary
 
+Further design work and user research so quickCop will be able to provide a great experience in browsing and tracking products.
+
 - Informal feedback mainly related to ease of use and better user control
   - more customizable notification settings like frequency and price range
   - automatic buying and help purchasing
