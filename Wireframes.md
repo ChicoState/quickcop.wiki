@@ -36,7 +36,13 @@ The hamburger menu allows users to navigate to different sections of QuickCop. U
 
 On the right is the hamburger menu wireframe with one of the 2 dropdowns open. They both dropdown into some of the more popular choices and a see all.
 
-<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/f2ecd336-50ef-4cca-a1a4-d267581618eb" />
+
+<img width="393" height="852" alt="Store" src="https://github.com/user-attachments/assets/95591cf9-ab02-4da9-a20e-0e4712cbbbf8" />
+
+<img width="393" height="852" alt="Store - specific" src="https://github.com/user-attachments/assets/df2ee0a0-da31-4aba-aed4-8e6a229d6199" />
+
+
+
 
 When users select a category or store, they are taken to a page showing products that are related to that selection. From this page, they can choose a product to view its details.
 
