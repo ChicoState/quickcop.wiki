@@ -54,7 +54,7 @@ Further design work and user research so quickCop will be able to provide a grea
   - Better formatting to know how it will look in the end
 
 
-[Full phase 2 report](https://github.com/ChicoState/quickcop/wiki/phasell)
+[Full phase 2 report](https://github.com/ChicoState/quickcop/wiki/phaseII)
 
 
 # Phase 2: Refining interaction and designing wireframes
