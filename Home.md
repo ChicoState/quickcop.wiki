@@ -55,3 +55,9 @@ Further design work and user research so quickCop will be able to provide a grea
 
 
 [Full phase 2 report](https://github.com/ChicoState/quickcop/wiki/phase1l)
+
+
+# Phase 2: Refining interaction and designing wireframes
+## Executive Summary
+
+[Full phase 3 report](https://github.com/ChicoState/quickcop/wiki/phaseIII)
