@@ -1,6 +1,6 @@
 # [QuickCop](https://github.com/ChicoState/quickcop/wiki)
 
-# Phase III: 
+# Phase III: Usability Evaluation
 
 ## Introduction
 
