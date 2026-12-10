@@ -4,9 +4,17 @@
 
 ## Introduction
 
+QuickCop is an application used for setting alerts on products and browsing for them. The notifications are based on the user's settings, like if they want to be notified of a good sale or when the item is back in stock at a specific store. 
+
+During our previous phase, Phase II, we focused on evaluating our wireframes and see what could be improved. We also did cognitive walkthroughs with three evaluators from outside our team to see how users would use our app and see if any problems may occur. Furthermore, we gathered informal feedback from fellow software engineering students during a demo of the app.
+
+For Phase III. we used the feedback and knowledge from the previous phase to further develop our wireframes and turn them into a prototype. This included adding more frames for missing pages and creating interactions for the frames. Using this developed prototype, we conducted a user test with students from the CSCI 431w course to see how user would interact and finish tasks on our prototype. We gathered data through the user test to identify faults and strengths of our design. We also gathered opinions like what features could be added to the app. 
+
 ## Methods
 
-### TEMP
+### User tests
+
+The User tests were a set of proctored research studies we conducted on the design of our prototype. 
 
 ## Findings
 
