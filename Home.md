@@ -60,4 +60,12 @@ Further design work and user research so quickCop will be able to provide a grea
 # Phase 3: Usability Evaluation
 ## Executive Summary
 
+ - The QuickCop prototype allows a more accurate experience of the application
+   - Ability to move between app pages and see how it will operate
+ - A set of User Tests were conducted with students from CSCI 431w
+   - task data collected included completion, navigation, rating, comments, etc.
+   - Users revealed a need to get filtering to work in final product and to have sample products within the protoype
+   - A friend's tab and ways to share items watched were the only suggested features
+ - Overall QuickCop was well received by users, but they would like to see it be more fleshed out
+
 [Full phase 3 report](https://github.com/ChicoState/quickcop/wiki/phaseIII)
