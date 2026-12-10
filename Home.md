@@ -60,6 +60,7 @@ Further design work and user research so quickCop will be able to provide a grea
 # Phase 3: Usability Evaluation
 ## Executive Summary
 
+*write starting exec sentence here like in PHASE II summary*
  - The QuickCop prototype allows a more accurate experience of the application
    - Ability to move between app pages and see how it will operate
  - A set of User Tests were conducted with students from CSCI 431w
