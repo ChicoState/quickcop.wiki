@@ -63,8 +63,10 @@ Further design work and user research so quickCop will be able to provide a grea
 ## Executive Summary
 
 **write starting exec sentence here like in PHASE II summary**
+
  - The QuickCop prototype allows a more accurate experience of the application
    - Ability to move between app pages and see how it will operate
+
  - A set of User Tests were conducted with students from CSCI 431w
    - task data collected included completion, navigation, rating, comments, etc.
    - Users revealed a need to get filtering to work in final product and to have sample products within the protoype
