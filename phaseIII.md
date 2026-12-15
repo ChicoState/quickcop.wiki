@@ -28,6 +28,20 @@ The User tests were a set of proctored research studies we conducted on the desi
 
 ## Findings
 
+The results of our usability evaluation was all positive. All 6 participants completed all 10 tasks. We had an average rating of 4.73/5 on how easy it was to do. The average satisfaction was 4.72/5. Task 1 and 7 received the highest rating with 5's for both. Task 3 received the lowest average difficulty rating with 3.83 and the lowest average satisfaction of 4.17 as well. All participants completed task 3 but had trouble finding the notification settings and understanding how to configure the alerts.
+
+# Qualitative Findings
+
+A common issue we noticed is that participants were sometimes confused on where to go to configure the notification settings. Some participants assumed that watching an item would automatically set up a restock notification, while others had trouble finding the settings icon. 
+
+Another issue was that participants had trouble searching and filtering products. Some participants tried to use different methods to find a product and said they wanted more filtering options.
+
+The issues aside, the participants generally liked the layout and navigation of QuickCop. Many mentioned that the hamburger menu made it easy to navigate. The also liked that many actions could be done with few clicks.
+
+The design of the product was also very familiar to most if not all participants. They were able to use their previous experience with other applications to navigate. 
+
+The complete data collected can be found in our [spreadsheet](https://docs.google.com/spreadsheets/d/1dPD6ph2UQGoe5qBaVywuJ9CW4uJbHmmLTFNGqrhpBfw/edit?usp=sharing).
+
 ### TEMP
 
 ## Conclusions
