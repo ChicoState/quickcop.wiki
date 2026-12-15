@@ -35,7 +35,7 @@ The results of our usability evaluation was all positive. All 6 participants com
 
 A common issue we noticed is that participants were sometimes confused on where to go to configure the notification settings. Some participants assumed that watching an item would automatically set up a restock notification, while others had trouble finding the settings icon. Another issue was that participants had trouble searching and filtering products. Some participants tried to use different methods to find a product and said they wanted more filtering options.
 
-The issues aside, the participants generally liked the layout and navigation of QuickCop. Many mentioned that the hamburger menu made it easy to navigate. The also liked that many actions could be done with few clicks. The design of the product was also very familiar to most if not all participants. They were able to use their previous experience with other applications to navigate. 
+The issues aside, the participants generally liked the layout and navigation of QuickCop. Many mentioned that the hamburger menu made it easy to navigate. The also liked that many actions could be done with few clicks. The design of the product was also very familiar to most if not all participants. They were able to use their previous experience with other applications to navigate. Another similarity between users was that multiple talked about adding a friends tab or some way to share their watched items, when we asked if there were any features they wanted.
 
 The complete data collected can be found in our [spreadsheet](https://docs.google.com/spreadsheets/d/1dPD6ph2UQGoe5qBaVywuJ9CW4uJbHmmLTFNGqrhpBfw/edit?usp=sharing).
 
