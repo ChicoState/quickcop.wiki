@@ -24,7 +24,11 @@ After completing all 10 tasks, we asked them additional questions about their ov
 
 ## User tests
 
-The User tests were a set of proctored research studies we conducted on the design of our prototype. 
+The User tests were a set of proctored research studies we conducted on the design of our prototype. The goal was to better understand how users interacted with QuickCop and find any usability issues.
+
+Below are the protocol we followed during our usability evaluation.
+ - [Usability Test Protocol](https://docs.google.com/document/d/1Ry_NWfOs0p3vBM9DJhuN0SZT_-hgHo0Q2TEuuEooS74/edit?usp=sharing)
+
 
 ## Findings
 
