@@ -42,8 +42,28 @@ The design of the product was also very familiar to most if not all participants
 
 The complete data collected can be found in our [spreadsheet](https://docs.google.com/spreadsheets/d/1dPD6ph2UQGoe5qBaVywuJ9CW4uJbHmmLTFNGqrhpBfw/edit?usp=sharing).
 
-### TEMP
-
 ## Conclusions
 
+Overall, our evaluation showed that QuickCop was pretty easy to use and that participants were able to successfully complete all the tasks. However, we were able to spot areas that needed improvements through this evaluation. 
+
+One main change we would do is making the notification settings more noticeable. Some participants wasn't sure what the difference between watching and item and configuring its notification was. If we provide clearer labels or make the notification settings more visible, it could help with this issue. 
+
+We would also recommend improving the search and filtering options. While unsure if the search was hard to see or if participants assumed search wasn't working due to it being a prototype, improving it will help regardless.
+
+A clear feedback when the users change their notification settings would help a lot as it would tell the user something did happen and what they changed was successful. We showed this with our watch buttons as they changed from green to red. Implementing something similar to our notification settings would be a nice improvement.
+
+Although there are areas that could be improved, there are also parts of our design that we would keep. Participants liked the hamburger menu because it allowed them to easily navigate between different pages. We would also keep the simple layout and the ability to do stuff with only a few clicks. The watch and unwatch feature was another part of the design that we would keep as participants had good and positive feedback on it. 
+
+To sum it up, we believe that the current designs is a good foundation for QuickCop. The feedback and suggestions given to us during our usability evaluation will help us improve the areas that the participants found most confusing. 
+
 ## Caveats
+
+There were some limitations to our usability evaluation. One limitation was the amount of people participating. We only had 6 people participate so the results may not accurately represents all potential users of QuickCop.
+
+Another limitation was the age range of our participants. All participants were between the age of 21-27, meaning that we weren't able to gather feedback from a wider range of age groups.
+
+Our evaluation was also done using a prototype instead of a completed application. Some features such as searching, filtering, and images/information for products were limited. These limitations may have affected how the participants used the product.
+
+We also noticed that some participants were able to complete later tasks faster and easily due to becoming familiar with the prototype through the previous tasks. That might have changed the ratings for some tasks. 
+
+Although all tasks were completed, this doesn't, mean that the design was perfect or had no issues. Some participants still experienced confusion or difficulty before completing the task.
