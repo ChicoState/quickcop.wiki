@@ -22,7 +22,7 @@ For each task we took notes on how each participant navigated through the protot
 
 After completing all 10 tasks, we asked them additional questions about their overall experience with the QuickCop prototype. We asked what could be improved, features that they liked, additional features they would like to see, and if there was stuff they couldn't do and wanted to do. 
 
-### User tests
+## User tests
 
 The User tests were a set of proctored research studies we conducted on the design of our prototype. 
 
@@ -30,7 +30,7 @@ The User tests were a set of proctored research studies we conducted on the desi
 
 The results of our usability evaluation was all positive. All 6 participants completed all 10 tasks. We had an average rating of 4.73/5 on how easy it was to do. The average satisfaction was 4.72/5. Task 1 and 7 received the highest rating with 5's for both. Task 3 received the lowest average difficulty rating with 3.83 and the lowest average satisfaction of 4.17 as well. All participants completed task 3 but had trouble finding the notification settings and understanding how to configure the alerts.
 
-# Qualitative Findings
+### Qualitative Findings
 
 A common issue we noticed is that participants were sometimes confused on where to go to configure the notification settings. Some participants assumed that watching an item would automatically set up a restock notification, while others had trouble finding the settings icon. 
 
