@@ -24,6 +24,9 @@ For each task we took notes on how each participant navigated through the protot
 
 After completing all 10 tasks, we asked them debrief questions about their overall experience with the QuickCop prototype. We asked what could be improved, features that they liked, and additional features they would like to see. Users were also asked if there were any ui opinions they had like if there was a screen they wished they could reach from elsewhere. 
 
+Below are the protocol we followed during our usability evaluation.
+ - [Usability Test Protocol](https://docs.google.com/document/d/1Ry_NWfOs0p3vBM9DJhuN0SZT_-hgHo0Q2TEuuEooS74/edit?usp=sharing)
+
 ## Findings
 
 The results of our usability evaluation was all positive. All 6 participants completed all 10 tasks. We had an average rating of 4.73/5 on how easy it was to do. The average satisfaction was 4.72/5. Task 1 and 7 received the highest rating with 5's for both. Task 3 received the lowest average difficulty rating with 3.83 and the lowest average satisfaction of 4.17 as well. All participants completed task 3 but had trouble finding the notification settings and understanding how to configure the alerts.
