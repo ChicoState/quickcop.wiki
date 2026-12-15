@@ -11,6 +11,8 @@ QuickCop is an application that monitors product stocks and prices for you, so t
 - [Personas and Scenarios](https://github.com/ChicoState/quickcop/wiki/Personas-and-Scenarios)
 - [Sketches](https://github.com/ChicoState/quickcop/wiki/sketches)
 - [Wireframes](https://github.com/ChicoState/quickcop/wiki/Wireframes)
+- [Prototype](https://www.figma.com/design/wIAc5fjtWnjHRhVtiuLyPN/Prototype?node-id=0-1&p=f&t=NmZ2YDX8BOC5vc27-0)
+
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 ## Executive Summary
