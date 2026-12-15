@@ -53,12 +53,8 @@ To sum it up, we believe that the current designs is a good foundation for Quick
 
 ## Caveats
 
-There were some limitations to our usability evaluation. One limitation was the amount of people participating. We only had 6 people participate so the results may not accurately represents all potential users of QuickCop.
+There were some limitations to our usability evaluation. One limitation was the amount of people participating. We only had 6 people participate so the results may not accurately represents all potential users of QuickCop. Another limitation was the age range of our participants. All participants were between the age of 21-27, meaning that we weren't able to gather feedback from a wider range of age groups.
 
-Another limitation was the age range of our participants. All participants were between the age of 21-27, meaning that we weren't able to gather feedback from a wider range of age groups.
-
-Our evaluation was also done using a prototype instead of a completed application. Some features such as searching, filtering, and images/information for products were limited. These limitations may have affected how the participants used the product.
-
-We also noticed that some participants were able to complete later tasks faster and easily due to becoming familiar with the prototype through the previous tasks. That might have changed the ratings for some tasks. 
+Our evaluation was also done using a prototype instead of a completed application. Some features such as searching, filtering, and images/information for products were limited. These limitations may have affected how the participants used the product. We also noticed that some participants were able to complete later tasks faster and easily due to becoming familiar with the prototype through the previous tasks. That might have changed the ratings for some tasks. 
 
 Although all tasks were completed, this doesn't, mean that the design was perfect or had no issues. Some participants still experienced confusion or difficulty before completing the task.
